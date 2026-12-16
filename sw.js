@@ -1,4 +1,4 @@
-const C='meru-v1.7';
+const C='meru-v1.8';
 const assets=['./','index.html','manifest.json','icon.png','icon512.png','app-info.json','drive-backup.js?v=1.7'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(assets)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('meru-v')&&k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
