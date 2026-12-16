@@ -1,0 +1,10 @@
+{
+  "formatVersion": 1,
+  "appId": "meru-stats",
+  "name": "MERU STATS",
+  "version": "1.6",
+  "dataSchemaVersion": 1,
+  "launchUrl": "https://cadagaja-max.github.io/meru-stats/",
+  "repository": "cadagaja-max/meru-stats",
+  "releaseStatus": "verification"
+}
